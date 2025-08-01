@@ -40,7 +40,7 @@ HeyMate is an AI-powered messaging application that allows users to chat with th
 
 1. Clone the repository
 ```bash
-git clone https://github.com/7monish0/HeyMate.git
+git clone https://github.com/7monish0/HEY_MATE.git
 ```
 
 2. Change the directory
